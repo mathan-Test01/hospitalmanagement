@@ -1,0 +1,12 @@
+C:\MK\backend\src\HMS.Domain\obj\Debug\net8.0\HMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\MK\backend\src\HMS.Domain\obj\Debug\net8.0\HMS.Domain.AssemblyInfoInputs.cache
+C:\MK\backend\src\HMS.Domain\obj\Debug\net8.0\HMS.Domain.AssemblyInfo.cs
+C:\MK\backend\src\HMS.Domain\obj\Debug\net8.0\HMS.Domain.csproj.CoreCompileInputs.cache
+C:\MK\backend\src\HMS.Domain\obj\Debug\net8.0\HMS.Domain.dll
+C:\MK\backend\src\HMS.Domain\obj\Debug\net8.0\refint\HMS.Domain.dll
+C:\MK\backend\src\HMS.Domain\obj\Debug\net8.0\HMS.Domain.pdb
+C:\MK\backend\src\HMS.Domain\bin\Debug\net8.0\HMS.Domain.deps.json
+C:\MK\backend\src\HMS.Domain\bin\Debug\net8.0\HMS.Domain.dll
+C:\MK\backend\src\HMS.Domain\bin\Debug\net8.0\HMS.Domain.pdb
+C:\MK\backend\src\HMS.Domain\obj\Debug\net8.0\ref\HMS.Domain.dll
+C:\MK\backend\src\HMS.Domain\obj\Debug\net8.0\HMS.Domain.csproj.Up2Date

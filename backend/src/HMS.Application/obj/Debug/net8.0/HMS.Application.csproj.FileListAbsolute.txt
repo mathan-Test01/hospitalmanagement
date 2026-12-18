@@ -1,0 +1,15 @@
+C:\MK\backend\src\HMS.Application\bin\Debug\net8.0\HMS.Application.deps.json
+C:\MK\backend\src\HMS.Application\bin\Debug\net8.0\HMS.Application.dll
+C:\MK\backend\src\HMS.Application\bin\Debug\net8.0\HMS.Application.pdb
+C:\MK\backend\src\HMS.Application\bin\Debug\net8.0\HMS.Domain.dll
+C:\MK\backend\src\HMS.Application\bin\Debug\net8.0\HMS.Domain.pdb
+C:\MK\backend\src\HMS.Application\obj\Debug\net8.0\HMS.Application.csproj.AssemblyReference.cache
+C:\MK\backend\src\HMS.Application\obj\Debug\net8.0\HMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\MK\backend\src\HMS.Application\obj\Debug\net8.0\HMS.Application.AssemblyInfoInputs.cache
+C:\MK\backend\src\HMS.Application\obj\Debug\net8.0\HMS.Application.AssemblyInfo.cs
+C:\MK\backend\src\HMS.Application\obj\Debug\net8.0\HMS.Application.csproj.CoreCompileInputs.cache
+C:\MK\backend\src\HMS.Application\obj\Debug\net8.0\HMS.Appl.3C7B4939.Up2Date
+C:\MK\backend\src\HMS.Application\obj\Debug\net8.0\HMS.Application.dll
+C:\MK\backend\src\HMS.Application\obj\Debug\net8.0\refint\HMS.Application.dll
+C:\MK\backend\src\HMS.Application\obj\Debug\net8.0\HMS.Application.pdb
+C:\MK\backend\src\HMS.Application\obj\Debug\net8.0\ref\HMS.Application.dll
